@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Скилл хуков для Claude</title>
+<meta name="description" content="Бесплатный скилл для Claude: до 10 хуков на тему, раскадровка первых секунд и разбор старых роликов. Файл, установка и готовые запросы.">
+<meta property="og:title" content="Скилл хуков для Claude"><meta property="og:description" content="Файл, установка по шагам и готовые запросы.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#14110f,#f6f1ee);--mut:light-dark(#5d5651,#b8aea8);--line:light-dark(#dcd6d2,#3a302b);--acc:#ff4a1c;--soft:light-dark(#f4f1ef,#1e1714)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,76px)}h2{font-size:clamp(34px,4.6vw,50px);margin-bottom:22px}h3{font-size:18px;line-height:1.35;margin:0}
+p{margin:0 0 14px;max-width:66ch}a{color:inherit}
+.band{padding:clamp(40px,6vw,76px) max(5vw,18px)}.in{max-width:1120px;margin:auto}
+.hero{background:var(--acc);color:#14110f}.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center}
+.hero p{font-size:19px;margin:20px 0 26px}
+.btn,button{font:600 16px "Golos Text",Arial,sans-serif;border:0;border-radius:6px;cursor:pointer;min-height:44px}
+.btn{display:inline-block;background:#14110f;color:#fff;padding:15px 24px;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.phone{background:#14110f;color:#fff;border-radius:30px;padding:12px;max-width:290px;width:100%;margin:auto}
+.scr{border-radius:20px;aspect-ratio:9/15;background:#2b2522;padding:18px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.scr b{font:800 34px/1 "Sofia Sans Condensed","Arial Narrow",Arial,sans-serif}.scr small{display:block;font-size:13px;color:#ff9a7e;margin-bottom:4px}
+.rev{background:#fff;color:#14110f;border-radius:10px;padding:14px;transform:rotate(-3deg);font-size:15px;line-height:1.4}
+.hero .tel{font-size:16px;margin:18px 0 0}.cap{font-size:14px;text-align:center;margin:12px auto 0!important}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.g article{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:20px}
+.soft{background:var(--soft)}
+ol,ul{padding-left:1.2em;margin:12px 0}li{margin-bottom:10px;padding-left:4px}
+.ph{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.g p{margin:0}button{background:var(--ink);color:var(--bg);padding:0 14px;font-size:14px;flex:none}
+.g.three{grid-template-columns:repeat(3,minmax(0,1fr))}dl{margin:14px 0 0}dt{font-size:14px;color:var(--mut)}dd{margin:0 0 10px}
+.mut{color:var(--mut);font-size:15px}
+@media(max-width:760px){.hero .in,.two,.g,.g.three{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band hero"><div class="in"><div><h1>До 10 хуков для Reels по одной теме</h1>
+<p>Бесплатный скилл для Claude. К каждому хуку сразу пишет реплику, первый кадр, текст на экране и заголовок на обложку.</p>
+<a class="btn" href="viral-hooks-ru.zip" download>Скачать скилл (ZIP)</a><p class="tel">Открыли с телефона? Отправьте себе ссылку на эту страницу и продолжите с компьютера: установка описана для него.</p></div>
+<div><div class="phone" role="img" aria-label="Пример кадра: текст на экране, предмет в кадре и реплика"><div class="scr"><div><small>Текст на экране</small><b>Минус 12 гостей</b></div><div><small>Первый кадр</small><div class="rev">★☆☆☆☆<br>Ждали кофе 40 минут. Больше не придём.</div></div><div><small>Реплика</small>«Этот отзыв стоил мне 12 гостей»</div></div></div><p class="cap">Учебный пример</p></div></div></header>
+
+<section class="band"><div class="in"><h2>Установка</h2><div class="two"><div><h3>В Claude на сайте или в приложении на компьютере</h3><ol>
+<li>Скачайте файл <b>viral-hooks-ru.zip</b>. Распаковывать не надо.</li>
+<li>В настройках (Settings) откройте раздел возможностей (Capabilities) и включите выполнение кода и создание файлов: Code execution and file creation. В новом виде настроек пункт называется Create and edit files.</li>
+<li>Загрузите файл. Путь зависит от того, что у вас в боковом меню:<ul><li><b>есть Plugins:</b> Plugins → Add → Upload plugin</li><li><b>есть Customize:</b> Customize → Skills → «+» → Create skill → Upload a skill</li></ul></li>
+<li>Включите скилл в списке, откройте новый чат и вставьте первый запрос ниже.</li></ol>
+<p class="mut">По справке Claude, свои скиллы доступны и на бесплатном тарифе. Названия кнопок могут меняться.</p></div>
+<div><h3>В Claude Code</h3><ol><li>Распакуйте архив.</li><li>Положите папку viral-hooks-ru в папку <b>~/.claude/skills/</b></li><li>Откройте новый чат и напишите: «Дай 10 хуков на тему...»</li></ol>
+<h3>Если Claude отвечает как обычно</h3><p style="margin-top:12px">Начните запрос словами «Используй скилл viral-hooks-ru». Не помогло: проверьте, что он включён в списке, и откройте новый чат.</p></div></div></div></section>
+
+<section class="band soft"><div class="in"><h2>Готовые запросы</h2><p>Замените текст в квадратных скобках на свой.</p><div class="g"><article><div class="ph"><h3>Хуки по теме</h3><button type="button" data-c="p0">Скопировать</button></div><p id="p0">Дай 10 хуков для Reels. Тема: [ваша тема]. Для кого: [ваши зрители]. К каждому напиши реплику, первый кадр, текст на экране и заголовок на обложку. В конце выбери два лучших.</p></article><article><div class="ph"><h3>Починить первую фразу</h3><button type="button" data-c="p1">Скопировать</button></div><p id="p1">Проверь мой хук: «[ваша первая фраза]». В первом кадре у меня [что видно]. Скажи, где слабое место, и дай три новых варианта.</p></article><article><div class="ph"><h3>Собрать таблицу роликов</h3><button type="button" data-c="p2">Скопировать</button></div><p id="p2">На скриншотах статистика моих роликов. Собери таблицу CSV с колонками через точку с запятой: дата; первая фраза; что в первом кадре; текст на экране; просмотры; удержание 3 сек; пересылки; сохранения. Чего не видно, оставь пустым, ничего не придумывай.</p></article><article><div class="ph"><h3>Разобрать старые ролики</h3><button type="button" data-c="p3">Скопировать</button></div><p id="p3">Разбери мои ролики из таблицы. Покажи, что повторять, что исправить, и дай новые начала для трёх слабых. Отдельно подпиши, где факт, а где догадка. В конце собери файл «мои-выводы.md».</p></article><article><div class="ph"><h3>План на неделю</h3><button type="button" data-c="p4">Скопировать</button></div><p id="p4">Собери план на неделю, [сколько] роликов. Опирайся на мои выводы. На каждый ролик дай день, тему, хук со всеми слоями, содержание в двух фразах и призыв.</p></article><article><div class="ph"><h3>Продолжить через неделю</h3><button type="button" data-c="p5">Скопировать</button></div><p id="p5">Прикладываю файл «мои-выводы.md» и таблицу с новыми роликами. Обнови выводы: что подтвердилось, что нет. Потом дай хуки на следующую неделю.</p></article></div></div></section>
+
+<section class="band"><div class="in"><h2>Что он выдаёт</h2><p>Настоящий ответ скилла на учебную тему «Как владельцу кофейни отвечать на отзывы с помощью нейросети». Здесь три варианта из десяти.</p><div class="g three"><article><h3>Нейросеть прочитала наши плохие отзывы и нашла повтор</h3><dl><dt>Первый кадр</dt><dd>Распечатанные отзывы на столе, одно и то же слово обведено красным</dd><dt>Текст на экране</dt><dd>Гости жалуются на одно</dd><dt>Обложка</dt><dd>Что гости повторяют в отзывах</dd></dl></article><article><h3>Нейросеть может пообещать гостю возврат. Проверьте эту строчку</h3><dl><dt>Первый кадр</dt><dd>Готовый ответ на экране, палец на строке про возврат денег</dd><dt>Текст на экране</dt><dd>Проверьте до отправки</dd><dt>Обложка</dt><dd>Опасная строчка в ответе гостю</dd></dl></article><article><h3>Один ответ мой, второй написала нейросеть. Угадаете?</h3><dl><dt>Первый кадр</dt><dd>Два листа с ответами на барной стойке, между ними чашка</dd><dt>Текст на экране</dt><dd>Где человек, где нейросеть?</dd><dt>Обложка</dt><dd>Я против нейросети: ответ гостю</dd></dl></article></div></div></section>
+
+<section class="band soft"><div class="in"><h2>Как он учится на ваших роликах</h2><div class="two"><div><ol>
+<li>Сделайте скриншоты статистики роликов. Лучше от пятнадцати штук: и удачные, и провальные.</li>
+<li>Соберите из них таблицу запросом «Собрать таблицу роликов». Подойдёт любая нейросеть, которая читает картинки. Цифры сверьте глазами.</li>
+<li>Допишите первые фразы и что было в кадре: на скриншотах этого обычно нет.</li>
+<li>Отдайте таблицу скиллу с запросом «Разобрать старые ролики».</li></ol></div><div><h3>Зачем файл «мои-выводы.md»</h3><p style="margin-top:12px">Сам между чатами скилл ничего не помнит. Выводы лежат в файле: сохраните его и прикладывайте в следующий раз с новыми роликами. С каждым разбором у него больше ваших данных.</p></div></div></div></section>
+
+<section class="band"><div class="in"><h2>Чего ждать, а чего нет</h2><ul>
+<li>Скилл повышает шансы, но не обещает просмотры. Снимите два начала и сравните удержание первых трёх секунд.</li>
+<li>Самих 200 000 видео внутри нет. Там закономерности, которые авторы, по их словам, собрали при изучении этих роликов.</li>
+<li>MrBeast и Алекс Хормози в создании не участвовали. Их подходы описаны по открытым источникам.</li>
+<li>Там, где нужна ваша цифра, он ставит [ваша цифра]. Подставляйте только настоящую.</li></ul>
+<p class="mut" style="margin-top:28px">Основа: открытый скилл <a href="https://github.com/vyralcontent/content-skills">viral-hooks компании Vyral</a>, лицензия MIT, текст лицензии внутри архива. Русская инструкция, разбор роликов и план на неделю добавлены в этой версии. Справочники внутри на английском, Claude читает их сам и отвечает по-русски.</p></div></section>
+<script>
+document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{const e=document.getElementById(b.dataset.c);let ok=true;try{await navigator.clipboard.writeText(e.textContent)}catch{const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}b.textContent=ok?'Скопировано':'Текст выделен';setTimeout(()=>b.textContent='Скопировать',1800)});
+</script></body></html>
